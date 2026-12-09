@@ -1,20 +1,20 @@
 {
-  "name": "telus_nfv_taranis",
-  "package": "TELUS_NFV_Taranis",
-  "version": "1.0.0",
-  "title": "مكتبة telus_nfv_taranis — مكتبة TELUS_NFV_Taranis للغة APL للغة APL",
-  "description": "مكتبة TELUS_NFV_Taranis للغة APL. كلمات عربية للغة APL تلف حزمة TELUS_NFV_Taranis.",
-  "entry": "telus_nfv_taranis_funcs.py",
-  "license": "PSF-2.0",
-  "python": ">=3.9",
-  "requires": [
-    "TELUS_NFV_Taranis"
-  ],
-  "libraries": [],
-  "keywords": [
-    "apl",
-    "arabic",
-    "telus_nfv_taranis"
-  ],
-  "homepage": "https://github.com/AmmarBasha2011/apl-telus_nfv_taranis"
+ "name": "telus_nfv_taranis",
+ "package": "TELUS_NFV_Taranis",
+ "version": "1.0.0",
+ "title": "مكتبة telus_nfv_taranis للغة APL",
+ "description": "مكتبة TELUS_NFV_Taranis للغة APL. كلمات عربية للغة APL تلف حزمة TELUS_NFV_Taranis.",
+ "entry": "telus_nfv_taranis_funcs.py",
+ "license": "PSF-2.0",
+ "python": ">=3.9",
+ "requires": [
+  "TELUS_NFV_Taranis"
+ ],
+ "libraries": [],
+ "keywords": [
+  "apl",
+  "arabic",
+  "telus_nfv_taranis"
+ ],
+ "homepage": "https://github.com/AmmarBasha2011/apl-telus_nfv_taranis"
 }
