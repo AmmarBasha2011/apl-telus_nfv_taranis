@@ -1,3 +1,5 @@
+Last updated: 2026-12-07
+
 # مكتبة telus_nfv_taranis للغة APL
 
 مكتبة TELUS_NFV_Taranis للغة APL. كلمات عربية للغة APL تلف حزمة Python الحقيقية `TELUS_NFV_Taranis`.
